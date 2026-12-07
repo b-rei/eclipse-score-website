@@ -5,6 +5,7 @@
       <p class="events-feed-eyebrow">{{ $content.eyebrow }}</p>
       <h2>{{ $content.title }}</h2>
       <p>{{ $content.description }}</p>
+      {{ with .Params.past_appearances }}<a class="events-archive-jump" href="#past-appearances">S-CORE at past events <span aria-hidden="true">&darr;</span></a>{{ end }}
     </header>
     <efsc-collection pagesize="3" autoscroll="true">
       <efsc-event-filters></efsc-event-filters>
@@ -14,3 +15,33 @@
     {{ partial "events/fallback.html" . }}
   </div>
 </section>
+{{ with .Params.past_appearances }}
+  <section class="events-archive-section" id="past-appearances" aria-labelledby="past-appearances-heading">
+    <div class="score-shell">
+      <header class="events-feed-heading">
+        <p class="events-feed-eyebrow">{{ .eyebrow }}</p>
+        <h2 id="past-appearances-heading">{{ .title }}</h2>
+        <p>{{ .description }}</p>
+      </header>
+      <ol class="events-archive-list">
+        {{ range .items }}
+          {{ $event := . }}
+          <li class="events-archive-item">
+            <p class="events-archive-date">{{ .date }}</p>
+            <div class="events-archive-details">
+              <h3>{{ .title }}</h3>
+              <p class="events-archive-location">{{ .location }}</p>
+              <p><strong>{{ .speakers_label | default "Speakers" }}:</strong> {{ .speakers }}</p>
+              <p><strong>Topic:</strong> {{ .topic }}</p>
+              {{ with .href }}
+                {{ $href := . }}
+                {{ if not $event.external }}{{ $href = . | relURL }}{{ end }}
+                <a class="events-archive-link" href="{{ $href }}"{{ if $event.external }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ $event.link_label }} <span aria-hidden="true">&rarr;</span></a>
+              {{ end }}
+            </div>
+          </li>
+        {{ end }}
+      </ol>
+    </div>
+  </section>
+{{ end }}

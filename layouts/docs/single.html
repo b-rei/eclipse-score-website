@@ -71,5 +71,18 @@
       </div>
     </div>
   </section>
+
+  {{ with .Params.brand_assets }}
+    <section class="documentation-brand">
+      <div class="score-shell documentation-brand-inner">
+        <div>
+          <p class="documentation-eyebrow">{{ .eyebrow }}</p>
+          <h2>{{ .title }}</h2>
+          <p>{{ .description }}</p>
+        </div>
+        <a class="documentation-brand-link" href="{{ .href | relURL }}">{{ .label }} <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+  {{ end }}
 </main>
 {{ end }}

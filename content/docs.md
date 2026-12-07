@@ -15,6 +15,13 @@ description = "Get oriented with the platform, learn its key concepts, and follo
 label = "Open the User’s Guide"
 href = "https://eclipse-score.github.io/score/main/users_guide/index.html"
 
+[brand_assets]
+eyebrow = "PROJECT RESOURCES"
+title = "Brand & Assets"
+description = "Find the Eclipse S-CORE logos, design principles, colour palettes and presentation template."
+label = "Explore Brand & Assets"
+href = "brand-assets.html"
+
 [repository_map]
 eyebrow = "HOW THE PROJECT IS ORGANIZED"
 title = "Documentation follows the work"

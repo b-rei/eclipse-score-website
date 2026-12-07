@@ -3,6 +3,7 @@ title = "Brand & Assets"
 description = "Eclipse S-CORE visual identity, logo and website design references."
 type = "brand-assets"
 layout = "single"
+active_nav = "docs"
 extra_styles = ["css/brand-assets.css"]
 stage_eyebrow = "ECLIPSE S-CORE"
 stage_title = "Brand & Assets"

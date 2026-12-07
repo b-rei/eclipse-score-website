@@ -84,10 +84,27 @@
 
 .documentation-primary-link:focus-visible,
 .documentation-repository a:focus-visible,
-.documentation-link:focus-visible {
+.documentation-link:focus-visible,
+.documentation-brand-link:focus-visible {
   outline: 3px solid var(--score-orange);
   outline-offset: 3px;
 }
+
+.documentation-brand {
+  padding: 38px 0;
+  background: #fff;
+}
+
+.documentation-brand-inner {
+  display: grid;
+  gap: 20px;
+}
+
+.documentation-brand-inner > div { max-width: 760px; }
+.documentation-brand h2 { margin-bottom: 10px; font-size: 1.5rem; line-height: 1.2; }
+.documentation-brand p:last-child { margin-bottom: 0; color: var(--score-body); line-height: 1.7; }
+.documentation-brand-link { justify-self: start; color: var(--score-orange-dark); font-weight: 800; text-decoration: none; }
+.documentation-brand-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 .documentation-map {
   padding: 48px 0 54px;

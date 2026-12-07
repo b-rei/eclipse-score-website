@@ -32,7 +32,7 @@
       {{ $software := dict "@context" "https://schema.org" "@type" "SoftwareSourceCode" "name" .Site.Title "description" .Description "url" .Permalink "codeRepository" .Site.Params.github_url "publisher" (dict "@type" "Organization" "name" "Eclipse Foundation" "url" "https://www.eclipse.org/") }}
       <script type="application/ld+json">{{ $software | jsonify | safeJS }}</script>
     {{ end }}
-    <link rel="icon" href="{{ "images/icons/logo.svg" | relURL }}" type="image/svg+xml">
+    <link rel="icon" href="{{ "images/icons/favicon.ico" | relURL }}" type="image/x-icon">
     <link rel="preload" href="{{ "fonts/manrope/manrope-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
     <script defer src="{{ "js/site-navigation.js" | relURL }}"></script>

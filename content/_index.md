@@ -101,7 +101,7 @@ title = "International"
 description = "A **global community** supports entry into the **major automotive markets**."
 
 [[proof_points.items]]
-title = "Free & OSS"
+title = "Fully OSS"
 description = "Developed openly by a community whose members **contribute on equal footing**."
 
 [[proof_points.items]]
