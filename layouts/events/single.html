@@ -5,3 +5,7 @@
   {{ partial "events/feed.html" . }}
 </main>
 {{ end }}
+
+{{ define "scripts" }}
+  <script defer src="{{ "js/events-archive.js" | relURL }}"></script>
+{{ end }}

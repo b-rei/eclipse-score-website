@@ -23,7 +23,14 @@
         <h2 id="past-appearances-heading">{{ .title }}</h2>
         <p>{{ .description }}</p>
       </header>
-      <ol class="events-archive-list">
+      {{ if gt (len .items) 5 }}
+        <nav class="events-archive-pagination events-archive-pagination--top" aria-label="Past S-CORE events pages, top" hidden>
+          <button type="button" data-events-previous aria-controls="events-archive-list">Previous</button>
+          <span data-events-page-status></span>
+          <button type="button" data-events-next aria-controls="events-archive-list">Next</button>
+        </nav>
+      {{ end }}
+      <ol class="events-archive-list" id="events-archive-list">
         {{ range .items }}
           {{ $event := . }}
           <li class="events-archive-item">
@@ -42,6 +49,13 @@
           </li>
         {{ end }}
       </ol>
+      {{ if gt (len .items) 5 }}
+        <nav class="events-archive-pagination" aria-label="Past S-CORE events pages, bottom" hidden>
+          <button type="button" data-events-previous aria-controls="events-archive-list">Previous</button>
+          <span data-events-page-status role="status" aria-live="polite"></span>
+          <button type="button" data-events-next aria-controls="events-archive-list">Next</button>
+        </nav>
+      {{ end }}
     </div>
   </section>
 {{ end }}
