@@ -51,7 +51,7 @@ version = "v0.10"
 status = "Shipped"
 status_class = "shipped"
 title = "Verification"
-dates = "Sep 8 - Nov 4, 2026"
+dates = "Sep 8 - Nov 5, 2026"
 summary = "Test and link platform requirements."
 release_notes_url = "https://eclipse-score.github.io/reference_integration/v0.10.0/s_core_v_1/releases/release_note_score_v0_10.html"
 
@@ -60,7 +60,7 @@ version = "v1.0"
 status = "Shipped"
 status_class = "shipped"
 title = "Hardening + Release"
-dates = "Nov 4 - Dec 15, 2026"
+dates = "Nov 5 - Dec 15, 2026"
 summary = "Close gaps and prepare the release."
 
 [goals]
