@@ -23,7 +23,7 @@ style = "secondary"
 [milestone]
 eyebrow = "NEXT MILESTONE"
 heading = "S-CORE 1.0 is shipped"
-date = "15 DEC 2026"
+date = "Dec 15, 2026"
 summary = "The 1.0 release brings selected platform modules, verification evidence and qualifiable process state together."
 primary_label = "Explore the 1.0 release notes"
 primary_href = "https://eclipse-score.github.io/reference_integration/main/s_core_v_1/releases/releases.html"
