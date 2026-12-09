@@ -57,8 +57,8 @@ release_notes_url = "https://eclipse-score.github.io/reference_integration/v0.10
 
 [[release_gates]]
 version = "v1.0"
-status = "In progress"
-status_class = "current"
+status = "Shipped"
+status_class = "shipped"
 title = "Hardening + Release"
 dates = "Nov 4 - Dec 15, 2026"
 summary = "Close gaps and prepare the release."

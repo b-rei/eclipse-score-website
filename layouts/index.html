@@ -1,6 +1,19 @@
 {{ define "main" }}
 <main class="score-page">
-  {{ partial "homepage/hero.html" . }}
+  <section class="score-home-carousel" aria-label="S-CORE highlights" aria-roledescription="carousel">
+    <div class="score-home-carousel-track">
+      <div class="score-home-carousel-slide is-active" data-carousel-slide="milestone" role="group" aria-roledescription="slide" aria-label="1 of 2" aria-hidden="false">
+        {{ partial "homepage/milestone.html" . }}
+      </div>
+      <div class="score-home-carousel-slide" data-carousel-slide="hero" role="group" aria-roledescription="slide" aria-label="2 of 2" hidden>
+        {{ partial "homepage/hero.html" . }}
+      </div>
+    </div>
+    <div class="score-home-carousel-dots" role="tablist" aria-label="Choose homepage highlight">
+      <button type="button" role="tab" aria-selected="true" aria-label="Show S-CORE v1.0 milestone" data-carousel-dot="0"></button>
+      <button type="button" role="tab" aria-selected="false" aria-label="Show main S-CORE introduction" data-carousel-dot="1"></button>
+    </div>
+  </section>
   {{ partial "homepage/start-here.html" . }}
   {{ partial "homepage/latest-news.html" . }}
   {{ partial "homepage/why-score.html" . }}

@@ -72,6 +72,9 @@
       {{ block "main" . }}{{ end }}
     </div>
     {{ partial "site-footer.html" . }}
+    {{ if .IsHome }}
+      <script defer src="{{ "js/home-carousel.js" | relURL }}"></script>
+    {{ end }}
     {{ if eq .Type "faq" }}
       <script src="{{ "js/faq.js" | relURL }}"></script>
     {{ else if eq .Type "events" }}
