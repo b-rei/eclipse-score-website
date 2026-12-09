@@ -153,6 +153,8 @@ html {
 .score-milestone-panel {
   width: 100%;
   max-width: 440px;
+  margin-right: auto;
+  margin-left: auto;
 }
 
 .score-milestone-panel h1 {
@@ -168,7 +170,7 @@ html {
   z-index: 2;
   top: 0;
   right: auto;
-  left: min(440px, calc(100% - 88px));
+  left: min(464px, calc(100% - 88px));
   display: grid;
   box-sizing: border-box;
   width: 88px;
@@ -199,7 +201,7 @@ html {
 .score-milestone-timeline li {
   position: relative;
   display: grid;
-  grid-template-columns: 52px max-content max-content;
+  grid-template-columns: 52px 120px max-content;
   justify-content: start;
   gap: 16px;
   align-items: center;
@@ -242,6 +244,21 @@ html {
   .score-milestone-visual {
     align-self: start;
     padding-top: 34px;
+  }
+
+  .score-milestone-panel {
+    width: 79.5%;
+    margin-right: 0;
+    margin-left: 20.5%;
+  }
+}
+
+@media (min-width: 701px) and (max-width: 980px) {
+  .score-milestone-panel {
+    width: calc(50% + 153px);
+    margin-right: 0;
+    margin-left: calc(50% - 153px);
+    justify-self: start;
   }
 }
 
@@ -288,6 +305,11 @@ html {
   }
 
   .score-milestone .score-hero-grid { padding-bottom: 35px; }
+  .score-milestone-panel {
+    width: 79.5%;
+    margin-right: 0;
+    margin-left: 20.5%;
+  }
   .score-milestone-heading-row { min-height: 84px; }
   .score-milestone .score-hero-copy h2 { max-width: calc(100% - 88px); }
   .score-milestone-date {
@@ -303,7 +325,7 @@ html {
   .score-milestone-panel h1 { font-size: 1.5rem; }
 
   .score-milestone-timeline li {
-    grid-template-columns: 48px max-content max-content;
+    grid-template-columns: 48px 120px max-content;
     gap: 12px;
     font-size: 0.72rem;
   }
