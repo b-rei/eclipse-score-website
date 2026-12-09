@@ -1,0 +1,29 @@
+{{ define "main" }}
+{{ partial "shared/compact-stage.html" (dict "eyebrow" "NEWS & EVENTS" "title" .Title "description" .Description) }}
+{{ partial "shared/news-section-nav.html" . }}
+<main class="editorial-page coverage-page">
+  <div class="score-shell">
+    {{ with .Params.items }}
+      <section class="coverage-section" aria-labelledby="coverage-heading">
+        <header class="coverage-heading">
+          <p>PRESS AND COMMUNITY</p>
+          <h2 id="coverage-heading">S-CORE in the news</h2>
+        </header>
+        <div class="coverage-grid">
+          {{ range sort . "sort_date" "desc" }}
+            <article class="coverage-card coverage-card--{{ .kind }}">
+              <p class="coverage-meta">
+                {{ if eq .kind "linkedin" }}<span class="coverage-kind coverage-kind--linkedin" aria-label="LinkedIn">LI</span>{{ else }}<span class="coverage-kind coverage-kind--press" aria-label="Press coverage"><span class="coverage-newspaper-icon" aria-hidden="true"></span></span>{{ end }}
+                {{ .date }} · {{ .source }}{{ with .detail }} · {{ . }}{{ end }}
+              </p>
+              <h3>{{ .title }}</h3>
+              <p>{{ .summary }}</p>
+              <a href="{{ .href }}" target="_blank" rel="noopener noreferrer">{{ if eq .kind "linkedin" }}Open LinkedIn post{{ else }}Read the article{{ end }} <span aria-hidden="true">&rarr;</span></a>
+            </article>
+          {{ end }}
+        </div>
+      </section>
+    {{ end }}
+  </div>
+</main>
+{{ end }}
