@@ -10,7 +10,7 @@ editorial_description = "Project releases, community stories, and perspectives f
 extra_styles = ["css/editorial.css"]
 
 [[articles.items]]
-date = "December 14, 2026"
+date = "December 15, 2026"
 title = "Eclipse S-CORE 1.0 is here"
 image = "images/news/teaser_v1_0.svg"
 image_alt = "S-CORE 1.0 milestone highlights: the exida safety audit, new crypto and diagnostics modules, and unified quality and SBOM processes."
@@ -23,7 +23,7 @@ The Eclipse Safe Open Vehicle Core (S-CORE) community announces the 1.0.0 releas
 
 ### Process maturity through an external safety audit
 
-An independent exida audit assessed the S-CORE development processes and toolchains against ISO 26262:2018. The audit found no deviation that counts as a major finding and no direct conflict with the objectives of ISO 26262. It confirms that S-CORE processes enable the development of safety-related software in an open-source environment, but it does not release the platform for production or replace the safety argumentation and assessment required for a particular series product.
+An independent exida audit assessed the S-CORE development processes and toolchains against ISO 26262:2018 in November 2026. The result was positive: no major findings were identified, and two minor follow-ups remain for the verification process. The assessment confirms that S-CORE processes enable the development of safety-related software in an open-source environment, but it does not release the platform for production or replace the safety argumentation and assessment required for a particular series product.
 
 ### New capabilities in 1.0.0
 
