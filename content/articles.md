@@ -16,7 +16,7 @@ image = "images/news/teaser_v1_0.svg"
 image_alt = "S-CORE 1.0 milestone highlights: the exida safety audit, new crypto and diagnostics modules, and unified quality and SBOM processes."
 summary = "S-CORE 1.0 brings new platform capabilities, a stronger quality baseline and an external assessment of the project's safety-oriented development processes."
 action_label = "Read the 1.0 release notes"
-action_url = "https://eclipse-score.github.io/reference_integration/main/releases/release_note_score_v1_0.html"
+action_url = "https://eclipse-score.github.io/reference_integration/v1.0.0/releases/release_note_score_v1_0.html"
 external = true
 body = """
 The Eclipse Safe Open Vehicle Core (S-CORE) community announces the 1.0.0 release of the reference integration. This milestone advances the platform toward a qualifiable software baseline while continuing to follow the project's **Open by Choice. Safe by Design.** philosophy.
@@ -37,7 +37,7 @@ The release also updates module and infrastructure baselines, separates platform
 
 ### Upgrade with the release notes
 
-Version 1.0.0 includes API changes and migration steps, including updated target names, configuration schemas and stakeholder requirement IDs. Engineering teams should review the [complete 1.0 release notes](https://eclipse-score.github.io/reference_integration/main/releases/release_note_score_v1_0.html) before upgrading from 0.10.
+Version 1.0.0 includes API changes and migration steps, including updated target names, configuration schemas and stakeholder requirement IDs. Engineering teams should review the [complete 1.0 release notes](https://eclipse-score.github.io/reference_integration/v1.0.0/releases/release_note_score_v1_0.html) before upgrading from 0.10.
 """
 
 [[articles.items]]
