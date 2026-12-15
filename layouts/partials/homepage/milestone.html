@@ -1,0 +1,38 @@
+{{ with .Params.milestone }}
+{{ $hero := $.Params.hero }}
+{{ $roadmap := site.GetPage "/roadmap" }}
+<section class="score-hero score-milestone" aria-labelledby="milestone-heading">
+  <div class="score-shell score-hero-grid">
+    <div class="score-hero-copy">
+      <p class="score-hero-eyebrow">{{ $hero.eyebrow }}</p>
+      <div class="score-milestone-heading-row">
+        <h2 id="milestone-heading">{{ .heading }}</h2>
+        <time class="score-milestone-date" datetime="2026-12-15">{{ .date }}</time>
+      </div>
+      <p class="score-hero-lead">{{ .summary }}</p>
+      {{ $primaryHref := .primary_href }}
+      {{ if not (hasPrefix $primaryHref "http") }}{{ $primaryHref = $primaryHref | relURL }}{{ end }}
+      <div class="score-hero-actions">
+        <a class="score-hero-link score-hero-link--primary" href="{{ $primaryHref }}"{{ if .primary_external }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .primary_label }}</a>
+        <a class="score-hero-link score-hero-link--secondary" href="{{ .secondary_href | relURL }}">{{ .secondary_label }}</a>
+      </div>
+    </div>
+    <div class="score-hero-visual score-milestone-visual">
+      <div class="score-milestone-panel">
+        <div class="score-milestone-panel-heading">
+          <h1>{{ range $index, $line := $hero.headline }}{{ if $index }}<br>{{ end }}{{ $line }}{{ end }}</h1>
+        </div>
+        <ol class="score-milestone-timeline" aria-label="S-CORE release timeline">
+          {{ range $roadmap.Params.release_gates }}
+            <li class="score-milestone-gate--{{ .status_class }}">
+              <span class="score-milestone-version">{{ replaceRE "^v" "" .version }}</span>
+              <span class="score-milestone-dates">{{ .dates }}</span>
+              <span class="score-milestone-status">{{ .status }}</span>
+            </li>
+          {{ end }}
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}

@@ -10,6 +10,37 @@ editorial_description = "Project releases, community stories, and perspectives f
 extra_styles = ["css/editorial.css"]
 
 [[articles.items]]
+date = "December 15, 2026"
+title = "Eclipse S-CORE 1.0 is here"
+image = "images/news/teaser_v1_0.svg"
+image_alt = "S-CORE 1.0 milestone highlights: the exida safety audit, new crypto and diagnostics modules, and unified quality and SBOM processes."
+summary = "S-CORE 1.0 brings new platform capabilities, a stronger quality baseline and an external assessment of the project's safety-oriented development processes."
+action_label = "Read the 1.0 release notes"
+action_url = "https://eclipse-score.github.io/reference_integration/v1.0.0/releases/release_note_score_v1_0.html"
+external = true
+body = """
+The Eclipse Safe Open Vehicle Core (S-CORE) community announces the 1.0.0 release of the reference integration. This milestone advances the platform toward a qualifiable software baseline while continuing to follow the project's **Open by Choice. Safe by Design.** philosophy.
+
+### Process maturity through an external safety audit
+
+An independent exida audit assessed the S-CORE development processes and toolchains against ISO 26262:2018 in November 2026. The result was positive: no major findings were identified, and two minor follow-ups remain for the verification process. The assessment confirms that S-CORE processes enable the development of safety-related software in an open-source environment, but it does not release the platform for production or replace the safety argumentation and assessment required for a particular series product.
+
+### New capabilities in 1.0.0
+
+- **Crypto 0.1.0** provides cryptographic services, key handling and a post-quantum cryptography provider. Reference integration examples include a crypto hashing demo and the Drive Replay showcase.
+- **Diagnostics 0.6.0** builds on Eclipse OpenSOVD. The SOVD gateway exposes platform and application diagnostics, while the classic diagnostic adapter connects UDS-based ECUs to the modern diagnostic stack.
+- **Unified build and analysis rules** apply shared warning, Clang-Tidy, Clippy and Miri settings across C++ and Rust modules, with static-analysis findings included in verification reports.
+- **SBOM delivery** adds product-level software bills of materials as release artefacts, covering modules that are integrated in the platform.
+- **Expanded integration scope** validates the platform across Linux on x86_64 and AArch64, Red Hat AutoSD and Elektrobit corbos Linux. QNX 8.0 targets are supported through the corresponding build and run instructions and require licensed toolchain access.
+
+The release also updates module and infrastructure baselines, separates platform and showcase archives, and strengthens platform integration and crash-recovery testing.
+
+### Upgrade with the release notes
+
+Version 1.0.0 includes API changes and migration steps, including updated target names, configuration schemas and stakeholder requirement IDs. Engineering teams should review the [complete 1.0 release notes](https://eclipse-score.github.io/reference_integration/v1.0.0/releases/release_note_score_v1_0.html) before upgrading from 0.10.
+"""
+
+[[articles.items]]
 date = "November 20, 2026"
 title = "A new website and visual identity for Eclipse S-CORE"
 image = "images/icons/Eclipse-S-CORE-colour-horizontal.png"

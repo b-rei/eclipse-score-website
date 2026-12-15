@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 480" role="img" aria-labelledby="title description">
+  <title id="title">Eclipse S-CORE 1.0 milestone</title>
+  <desc id="description">S-CORE 1.0 milestone highlights: external ISO 26262 process assessment, Crypto and Diagnostics modules, and unified quality rules with automated SBOMs.</desc>
+  <style>
+    @font-face {
+      font-family: Manrope;
+      src: url("../../fonts/manrope/manrope-latin.woff2") format("woff2");
+      font-weight: 100 900;
+    }
+    text { font-family: Manrope, Arial, sans-serif; }
+  </style>
+  <rect width="1600" height="480" fill="#f1f6f8" />
+  <path d="M0 0h520v480H0z" fill="#15334c" />
+  <path d="M0 0h12v480H0z" fill="#e47732" />
+  <path d="M462 0h58v480h-58z" fill="#1d4660" />
+
+  <text x="64" y="78" fill="#d5e5eb" font-size="20" font-weight="700">ECLIPSE S-CORE</text>
+  <path d="M64 104h64" stroke="#e47732" stroke-width="5" />
+  <text x="60" y="192" fill="#ffffff" font-size="54" font-weight="800">MILESTONE</text>
+  <rect x="66" y="216" width="76" height="30" rx="15" fill="#e47732" />
+  <text x="104" y="237" fill="#ffffff" font-size="15" font-weight="800" text-anchor="middle">1.0</text>
+  <text x="66" y="298" fill="#e7f0f3" font-size="21" font-weight="600">A stronger platform</text>
+  <text x="66" y="330" fill="#e7f0f3" font-size="21" font-weight="600">process and integration baseline.</text>
+  <text x="66" y="428" fill="#b9ccd5" font-size="15" font-weight="600">PROCESS  /  MODULES  /  QUALITY</text>
+
+  <text x="574" y="69" fill="#15334c" font-size="21" font-weight="800">MILESTONE HIGHLIGHTS</text>
+  <circle cx="548" cy="62" r="7" fill="#e47732" />
+
+  <g>
+    <rect x="574" y="100" width="300" height="294" rx="12" fill="#ffffff" stroke="#d5e0e6" stroke-width="2" />
+    <path d="M586 101h276" stroke="#008f83" stroke-width="6" />
+    <path d="M630 136l17 7v16c0 12-7 21-17 27-10-6-17-15-17-27v-16z" fill="#ffffff" stroke="#008f83" stroke-width="3" stroke-linejoin="round" />
+    <path d="m621 157 6 6 10-12" fill="none" stroke="#008f83" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="606" y="225" fill="#15334c" font-size="21" font-weight="800">Positive exida result</text>
+    <text x="606" y="250" fill="#15334c" font-size="21" font-weight="800">November 2026</text>
+    <text x="606" y="284" fill="#496174" font-size="16" font-weight="500">No major findings in the</text>
+    <text x="606" y="307" fill="#496174" font-size="16" font-weight="500">ISO 26262 process audit.</text>
+    <text x="606" y="330" fill="#496174" font-size="16" font-weight="500">Two verification follow-ups remain.</text>
+    <rect x="606" y="344" width="188" height="25" rx="12" fill="#e6f4f1" />
+    <text x="700" y="361" fill="#008f83" font-size="11" font-weight="800" text-anchor="middle">QUALIFIABLE FOUNDATION</text>
+  </g>
+
+  <g>
+    <rect x="900" y="100" width="300" height="294" rx="12" fill="#ffffff" stroke="#d5e0e6" stroke-width="2" />
+    <path d="M912 101h276" stroke="#e47732" stroke-width="6" />
+    <rect x="930" y="128" width="48" height="48" rx="8" fill="#fff0e5" />
+    <circle cx="954" cy="152" r="10" fill="none" stroke="#b9581d" stroke-width="3" />
+    <circle cx="954" cy="152" r="3" fill="#b9581d" />
+    <path d="M954 142v-5m0 30v-5m-10-10h-5m30 0h-5" fill="none" stroke="#b9581d" stroke-width="2.5" stroke-linecap="round" />
+    <text x="930" y="225" fill="#15334c" font-size="19" font-weight="800">Crypto and</text>
+    <text x="930" y="250" fill="#15334c" font-size="19" font-weight="800">Diagnostics modules</text>
+    <text x="930" y="284" fill="#496174" font-size="16" font-weight="500">Post-quantum crypto 0.1.0</text>
+    <text x="930" y="307" fill="#496174" font-size="16" font-weight="500">and OpenSOVD diagnostics</text>
+    <text x="930" y="330" fill="#496174" font-size="16" font-weight="500">0.6.0 enter the platform.</text>
+    <rect x="930" y="344" width="236" height="25" rx="12" fill="#fff0e5" />
+    <text x="1048" y="361" fill="#b9581d" font-size="12" font-weight="800" text-anchor="middle">CORE CAPABILITIES</text>
+  </g>
+
+  <g>
+    <rect x="1226" y="100" width="300" height="294" rx="12" fill="#ffffff" stroke="#d5e0e6" stroke-width="2" />
+    <path d="M1238 101h276" stroke="#31556b" stroke-width="6" />
+    <rect x="1256" y="128" width="48" height="48" rx="8" fill="#e9eef2" />
+    <path d="M1268 138h20l8 8v20h-28z" fill="#ffffff" stroke="#31556b" stroke-width="3" stroke-linejoin="round" />
+    <path d="M1288 138v9h8m-22 5h18m-18 7h18m-18 7h12" fill="none" stroke="#31556b" stroke-width="2.5" stroke-linecap="round" />
+    <circle cx="1298" cy="168" r="10" fill="#e47732" />
+    <path d="m1293 168 4 4 7-8" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="1256" y="225" fill="#15334c" font-size="21" font-weight="800">Unified quality and</text>
+    <text x="1256" y="250" fill="#15334c" font-size="21" font-weight="800">automated SBOMs</text>
+    <text x="1256" y="284" fill="#496174" font-size="16" font-weight="500">Shared build and analysis</text>
+    <text x="1256" y="307" fill="#496174" font-size="16" font-weight="500">rules, with SBOMs attached</text>
+    <text x="1256" y="330" fill="#496174" font-size="16" font-weight="500">to platform releases.</text>
+    <rect x="1256" y="344" width="236" height="25" rx="12" fill="#e9eef2" />
+    <text x="1374" y="361" fill="#31556b" font-size="12" font-weight="800" text-anchor="middle">QUALITY AND TRANSPARENCY</text>
+  </g>
+
+  <text x="574" y="430" fill="#496174" font-size="15" font-weight="700">ALSO UPDATED</text>
+  <rect x="696" y="402" width="140" height="40" rx="20" fill="#dfe9ee" />
+  <text x="764" y="428" fill="#15334c" font-size="15" font-weight="800" text-anchor="middle">ITF 1.0.0</text>
+  <rect x="850" y="402" width="170" height="40" rx="20" fill="#dfe9ee" />
+  <text x="935" y="428" fill="#15334c" font-size="15" font-weight="800" text-anchor="middle">Kyron 1.0.1</text>
+  <rect x="1034" y="402" width="220" height="40" rx="20" fill="#dfe9ee" />
+  <text x="1144" y="428" fill="#15334c" font-size="15" font-weight="800" text-anchor="middle">Docs-as-code 10.0.0</text>
+</svg>
