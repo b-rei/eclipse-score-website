@@ -67,6 +67,14 @@ icon = "images/home/icons/protect.svg"
 url = "https://eclipse-score.github.io/score/main/safety/index.html"
 external = true
 
+[[start_here.items]]
+title = "S-CORE Verified"
+description = "Learn how the shared TCK will test products against a specific S-CORE release. The program and product listings are coming soon."
+action = "Explore the Verified Program"
+icon = "images/home/icons/checklist.svg"
+url = "https://eclipsesdv.org/eclipse-s-core-verified-program/"
+external = true
+
 [safety_note]
 eyebrow = "IMPORTANT FOR SERIES PROGRAMS"
 heading = "A joint safety-ready core to start a series project"
