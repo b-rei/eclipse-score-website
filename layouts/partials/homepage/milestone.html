@@ -7,7 +7,7 @@
       <p class="score-hero-eyebrow">{{ $hero.eyebrow }}</p>
       <div class="score-milestone-heading-row">
         <h2 id="milestone-heading">{{ .heading }}</h2>
-        <time class="score-milestone-date" datetime="2026-12-15"><span class="score-milestone-date-check" aria-hidden="true"></span><span>{{ .date }}</span></time>
+        <time class="score-milestone-date" datetime="2026-12-15"><span>{{ .date }}</span><span class="score-milestone-date-check" aria-hidden="true"></span></time>
       </div>
       <p class="score-hero-lead">{{ range $index, $line := .summary_lines }}{{ if $index }}<br>{{ end }}{{ $line }}{{ end }}</p>
       {{ $primaryHref := .primary_href }}
