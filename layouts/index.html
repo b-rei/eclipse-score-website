@@ -9,9 +9,14 @@
         {{ partial "homepage/hero.html" . }}
       </div>
     </div>
-    <div class="score-home-carousel-dots" role="tablist" aria-label="Choose homepage highlight">
-      <button type="button" role="tab" aria-selected="true" aria-label="Show S-CORE v1.0 milestone" data-carousel-dot="0"></button>
-      <button type="button" role="tab" aria-selected="false" aria-label="Show main S-CORE introduction" data-carousel-dot="1"></button>
+    <div class="score-home-carousel-controls">
+      <div class="score-home-carousel-dots" role="tablist" aria-label="Choose homepage highlight">
+        <button type="button" role="tab" aria-selected="true" aria-label="Show S-CORE v1.0 milestone" data-carousel-dot="0"></button>
+        <button type="button" role="tab" aria-selected="false" aria-label="Show main S-CORE introduction" data-carousel-dot="1"></button>
+      </div>
+      <button type="button" class="score-home-carousel-toggle" data-carousel-toggle aria-label="Pause automatic slide rotation" title="Pause automatic slide rotation" aria-pressed="false">
+        <span class="score-home-carousel-toggle-icon" aria-hidden="true"></span>
+      </button>
     </div>
   </section>
   {{ partial "homepage/start-here.html" . }}
