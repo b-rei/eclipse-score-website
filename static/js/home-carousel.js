@@ -4,11 +4,13 @@
 
   const slides = [...carousel.querySelectorAll("[data-carousel-slide]")];
   const dots = [...carousel.querySelectorAll("[data-carousel-dot]")];
+  const pauseButton = carousel.querySelector("[data-carousel-toggle]");
   if (slides.length < 2) return;
 
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   let activeIndex = 0;
   let timer = null;
+  let manuallyPaused = false;
 
   const syncDots = () => {
     dots.forEach((dot, position) => dot.setAttribute("aria-selected", String(position === activeIndex)));
@@ -24,6 +26,15 @@
       slide.classList.toggle("is-instant", active);
     });
     syncDots();
+  };
+
+  const syncPauseButton = () => {
+    if (!pauseButton) return;
+    const label = manuallyPaused ? "Resume automatic slide rotation" : "Pause automatic slide rotation";
+    pauseButton.setAttribute("aria-label", label);
+    pauseButton.setAttribute("title", label);
+    pauseButton.setAttribute("aria-pressed", String(manuallyPaused));
+    pauseButton.hidden = reduceMotion.matches;
   };
 
   settle();
@@ -68,13 +79,23 @@
   };
 
   const stop = () => {
-    if (timer) window.clearInterval(timer);
+    if (timer) window.clearTimeout(timer);
     timer = null;
   };
 
+  const canRotate = () => !reduceMotion.matches
+    && !manuallyPaused
+    && !document.hidden
+    && !carousel.matches(":hover")
+    && !carousel.contains(document.activeElement);
+
   const start = () => {
     stop();
-    if (!reduceMotion.matches) timer = window.setInterval(() => show(activeIndex + 1), 30000);
+    if (!canRotate()) return;
+    timer = window.setTimeout(() => {
+      show(activeIndex + 1);
+      start();
+    }, 30000);
   };
 
   dots.forEach((dot, index) => {
@@ -84,10 +105,18 @@
     });
   });
 
+  if (pauseButton) {
+    pauseButton.addEventListener("click", () => {
+      manuallyPaused = !manuallyPaused;
+      syncPauseButton();
+      start();
+    });
+  }
+
   carousel.addEventListener("mouseenter", stop);
   carousel.addEventListener("mouseleave", start);
   carousel.addEventListener("focusin", stop);
-  carousel.addEventListener("focusout", start);
+  carousel.addEventListener("focusout", () => window.setTimeout(start, 0));
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) stop();
     else {
@@ -98,9 +127,11 @@
   if (reduceMotion.addEventListener) {
     reduceMotion.addEventListener("change", () => {
       if (reduceMotion.matches) settle();
+      syncPauseButton();
       start();
     });
   }
 
+  syncPauseButton();
   start();
 })();

@@ -31,13 +31,13 @@
     <path d="M586 101h276" stroke="#008f83" stroke-width="6" />
     <path d="M630 136l17 7v16c0 12-7 21-17 27-10-6-17-15-17-27v-16z" fill="#ffffff" stroke="#008f83" stroke-width="3" stroke-linejoin="round" />
     <path d="m621 157 6 6 10-12" fill="none" stroke="#008f83" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-    <text x="606" y="225" fill="#15334c" font-size="21" font-weight="800">Positive exida result</text>
-    <text x="606" y="250" fill="#15334c" font-size="21" font-weight="800">November 2026</text>
-    <text x="606" y="284" fill="#496174" font-size="16" font-weight="500">No major findings in the</text>
-    <text x="606" y="307" fill="#496174" font-size="16" font-weight="500">ISO 26262 process audit.</text>
-    <text x="606" y="330" fill="#496174" font-size="16" font-weight="500">Two verification follow-ups remain.</text>
+    <text x="606" y="225" fill="#15334c" font-size="20" font-weight="800">exida process review</text>
+    <text x="606" y="250" fill="#15334c" font-size="18" font-weight="800">ISO 26262:2018</text>
+    <text x="606" y="284" fill="#496174" font-size="16" font-weight="500">No direct conflict with ISO</text>
+    <text x="606" y="307" fill="#496174" font-size="16" font-weight="500">objectives in audited processes.</text>
+    <text x="606" y="330" fill="#496174" font-size="16" font-weight="500">Open actions remain documented.</text>
     <rect x="606" y="344" width="188" height="25" rx="12" fill="#e6f4f1" />
-    <text x="700" y="361" fill="#008f83" font-size="11" font-weight="800" text-anchor="middle">QUALIFIABLE FOUNDATION</text>
+    <text x="700" y="361" fill="#008f83" font-size="11" font-weight="800" text-anchor="middle">INTERIM PROCESS REVIEW</text>
   </g>
 
   <g>
