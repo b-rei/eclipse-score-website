@@ -69,7 +69,7 @@ external = true
 
 [[start_here.items]]
 title = "S-CORE Verified"
-description = "Learn how the shared TCK will test products against a specific S-CORE release. The program and product listings are coming soon."
+description = "Learn how a shared Technology Compatibility Kit will test products against a specific S-CORE release."
 action = "Explore the Verified Program"
 icon = "images/home/icons/checklist.svg"
 url = "https://eclipsesdv.org/eclipse-s-core-verified-program/"

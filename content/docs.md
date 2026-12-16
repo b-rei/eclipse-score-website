@@ -103,6 +103,13 @@ label = "View releases"
 href = "https://eclipse-score.github.io/score/main/score_releases/index.html"
 
 [[doc_sections.links]]
+title = "S-CORE Verified Program"
+description = "Learn how a shared Technology Compatibility Kit (TCK) and technical review assess a product version against a specific S-CORE release. The program is coming soon; a TCK pass is not safety certification, and logo use requires separate Eclipse Foundation approval."
+label = "Explore the Verified Program"
+href = "https://eclipsesdv.org/eclipse-s-core-verified-program/"
+external = true
+
+[[doc_sections.links]]
 title = "Integration status"
 description = "Check the current state of the integrated platform baseline."
 label = "View status dashboard"
