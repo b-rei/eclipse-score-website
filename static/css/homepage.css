@@ -57,7 +57,8 @@ html {
 }
 
 .score-home-carousel-slide[hidden] {
-  display: none;
+  display: block;
+  visibility: hidden;
 }
 
 .score-home-carousel-slide {
@@ -249,6 +250,16 @@ html {
   font-weight: 800;
   line-height: 1.35;
   text-align: center;
+  align-content: center;
+  gap: 5px;
+}
+
+.score-milestone-date-check {
+  width: 7px;
+  height: 12px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
 }
 
 .score-milestone-timeline {
@@ -301,6 +312,8 @@ html {
 }
 
 .score-milestone-gate--shipped::before { background: var(--score-orange-light); }
+.score-milestone-gate--earlier::before { background: rgba(220, 232, 244, 0.6); }
+.score-milestone-gate--earlier .score-milestone-version { font-size: 1rem; }
 
 .score-latest-news .score-mini { margin: 0; }
 
@@ -368,7 +381,7 @@ html {
     min-height: 785px;
   }
 
-  .score-milestone .score-hero-grid { padding-bottom: 35px; }
+  .score-milestone .score-hero-grid { padding: 24px 0 19px; }
   .score-milestone-panel {
     width: 79.5%;
     margin-right: 0;
