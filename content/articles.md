@@ -21,9 +21,9 @@ external = true
 body = """
 The Eclipse Safe Open Vehicle Core (S-CORE) community announces the 1.0.0 release of the reference integration. This milestone advances the platform toward a qualifiable software baseline while continuing to follow the project's **Open by Choice. Safe by Design.** philosophy.
 
-### Process maturity through an external safety audit
+### External exida process assessment
 
-An independent exida audit assessed the S-CORE development processes and toolchains against ISO 26262:2018 in November 2026. The result was positive: no major findings were identified, and two minor follow-ups remain for the verification process. The assessment confirms that S-CORE processes enable the development of safety-related software in an open-source environment, but it does not release the platform for production or replace the safety argumentation and assessment required for a particular series product.
+An independent exida audit assessed the S-CORE development processes and toolchains against ISO 26262:2018. The final v1.0 release notes describe its interim report as identifying findings requiring attention, but no direct conflict with ISO 26262 objectives in the processes audited. The report states those processes enable the development of safety-related software in the planned environment. The related [process-description v2.3.0 release note](https://github.com/eclipse-score/process_description/blob/v2.3.1/process/release_notes/release_note_v_2_3_0.rst) records eight open actions, seven recommendations and one audit activity not yet started, including a major finding concerning confidence in software tools. This is a process assessment, not product safety certification; the v1.0 release does not provide completed safety argumentation or a performed safety assessment.
 
 ### New capabilities in 1.0.0
 
